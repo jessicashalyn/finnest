@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #292E38, #73819E);
+  color: white;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  border-bottom: 1px solid #A4A4B2;
+}
+
+.header-right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.profile {
+  width: 35px;
+  border-radius: 50%;
+}
+
+/* LAYOUT */
+.container {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: #485478;
+  padding: 20px;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin-top: 20px;
+  flex-grow: 1;
+}
+
+.sidebar ul li {
+  padding: 10px;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: white;
+  display: block;
+}
+
+.sidebar ul li a:hover {
+  color: #A4A4B2;
+}
+
+.bottom-links {
+  margin-top: auto;
+  font-size: 12px;
+  color: #A4A4B2;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.title {
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* NOTIFICATION BOX */
+.section {
+  margin-top: 20px;
+}
+
+.section h4 {
+  margin-bottom: 10px;
+  color: #A4A4B2;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-box {
+  background: #292E38;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #292E38;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #A4A4B2;
+  text-decoration: none;
+}
+
+.disclaimer-text {
+  font-size: 12px;
+  color: #A4A4B2;
+}
+/* ================= LAPTOP ================= */
+@media (max-width: 1024px) {
+  /* Small laptop styles */
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  /* Tablet styles */
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  /* Mobile styles */
+}

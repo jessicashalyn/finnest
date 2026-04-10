@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Beneficiary</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/js/addbeneficiary.css">
+</head>
+
+<body>
+
+<header class="header">
+  <h2>SecureBank</h2>
+</header>
+
+<div class="container">
+
+  <div class="form-box">
+
+    <h2>Add Beneficiary</h2>
+
+    <label>Beneficiary Name</label>
+    <input type="text" id="name" placeholder="Enter beneficiary name">
+
+    <label>Account Number</label>
+    <input type="text" id="account" placeholder="Enter account number">
+
+    <label>IFSC</label>
+    <input type="text" id="ifsc" placeholder="Enter IFSC code">
+
+    <label>Bank Name</label>
+    <input type="text" id="bank" placeholder="Enter bank name">
+
+    <div class="btn-group">
+      <button onclick="cancel()">Cancel</button>
+      <button class="transfer-btn" onclick="saveBeneficiary()">Save</button>
+    </div>
+
+  </div>
+
+</div>
+
+<footer class="footer">
+  <p>© 2026 Online Banking Mock</p>
+</footer>
+
+<script src="assets/css/js/addbeneficiary.js"></script>
+</body>
+</html>

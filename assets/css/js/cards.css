@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #292E38, #73819E);
+  color: white;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-bottom: 1px solid #A4A4B2;
+}
+
+.profile {
+  width: 35px;
+  border-radius: 50%;
+}
+
+/* LAYOUT */
+.container {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: #485478;
+  padding: 20px;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin-top: 20px;
+  flex-grow: 1;
+}
+
+.sidebar ul li {
+  padding: 10px;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar .active {
+  background: rgba(255,255,255,0.2);
+  border-radius: 5px;
+}
+
+.bottom-links {
+  margin-top: auto;
+  font-size: 12px;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.title {
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* CARD BLOCK */
+.card-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.card-info p {
+  font-weight: bold;
+}
+
+.card-info small {
+  color: #A4A4B2;
+}
+
+button {
+  margin-top: 5px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  background: #485478;
+  color: white;
+  cursor: pointer;
+}
+
+.card-img {
+  width: 180px;
+  border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #292E38;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #A4A4B2;
+  text-decoration: none;
+}
+
+.disclaimer-text {
+  font-size: 12px;
+  color: #A4A4B2;
+}
+/* ================= LAPTOP ================= */
+@media (max-width: 1024px) {
+  /* Small laptop styles */
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  /* Tablet styles */
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  /* Mobile styles */
+}

@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #292E38, #73819E);
+  color: white;
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* IMAGE AS BACKGROUND FRAME */
+#hero-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+#hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* 🔥 makes it fill like Figma */
+  opacity: 0.9;
+}
+
+/* CONTENT ON IMAGE */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 600px;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  background: #485478;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.buttons button:hover {
+  opacity: 0.8;
+}
+
+/* SECTION */
+.section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+}
+
+.desc {
+  color: #A4A4B2;
+}
+
+/* CARDS */
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.card {
+  background: #485478;
+  padding: 15px 20px;
+  border-radius: 8px;
+  min-width: 180px;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #A4A4B2;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+.footer-links {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #485478;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+.disclaimer-text {
+  font-size: 12px;
+  color: #A4A4B2;
+}
+/* ================= LAPTOP ================= */
+@media (max-width: 1024px) {
+  /* Small laptop styles */
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  /* Tablet styles */
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  /* Mobile styles */
+}

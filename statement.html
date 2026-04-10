@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Statements - SecureBank</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/js/statement.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <h2>🏦 SecureBank</h2>
+  <div class="header-right">
+    <span onclick="goToNotifications()">🔔</span>
+    <img src="https://randomuser.me/api/portraits/women/44.jpg">
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <p class="user">Emily Carter</p>
+
+    <ul>
+      <li><a href="home.html">Dashboard</a></li>
+      <li><a href="accounts.html">Accounts</a></li>
+      <li><a href="payments.html">Payments</a></li>
+      <li><a href="transactions.html">Transfers</a></li>
+      <li class="active"><a href="statements.html">Statements</a></li>
+      <li><a href="cards.html">Cards</a></li>
+    </ul>
+
+    <div class="bottom-links">
+      <a href="helpandsupport.html">Help & Support</a>
+      <a href="profileandsetting.html">Profile & Settings</a>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <h2 class="title">Account Statement</h2>
+
+    <!-- SUMMARY -->
+    <div class="card">
+      <h4>Account Summary</h4>
+      <p>Sophia Carter | 1234567890</p>
+      <p>Checking Account | $5,432.10</p>
+      <p>July 26, 2024</p>
+    </div>
+
+    <!-- FILTERS -->
+    <div class="filters">
+      <button onclick="filterRange(7)">Last 7 Days</button>
+      <button onclick="filterRange(30)">Last 30 Days</button>
+      <button onclick="resetFilters()">Custom Date</button>
+
+      <div class="type-filter">
+        <button onclick="filterType('all')">All</button>
+        <button onclick="filterType('credit')">Credit</button>
+        <button onclick="filterType('debit')">Debit</button>
+      </div>
+
+      <input type="text" placeholder="Search transactions" onkeyup="searchData(this.value)">
+    </div>
+
+    <!-- TABLE -->
+    <div class="card">
+      <table>
+        <thead>
+          <tr>
+            <th>Description</th>
+            <th>Amount</th>
+            <th>Date</th>
+            <th>Reference</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+    <!-- EXPORT -->
+    <div class="export">
+      <button onclick="downloadPDF()">Download PDF</button>
+      <button onclick="downloadExcel()">Download Excel</button>
+      <button onclick="emailStatement()">Email Statement</button>
+    </div>
+
+    <!-- EMPTY STATE -->
+    <div id="emptyState" class="empty">
+      <img src="https://cdn-icons-png.flaticon.com/512/4076/4076549.png">
+      <p>No Transactions Found</p>
+      <button onclick="resetFilters()">Refresh</button>
+    </div>
+
+  </main>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Features</a>
+  <a href="#">Contact</a>
+  <span>Disclaimer: This is a mock UI</span>
+  <p>© 2026 Online Banking Mock. All rights reserved.</p>
+</footer>
+
+<script src="assets/css/js/statement.js"></script>
+</body>
+</html>

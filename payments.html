@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bill Payments</title>
+  <link rel="stylesheet" href="assets/css/js/payments.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- jsPDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <h2>SecureBank</h2>
+</header>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h3>Emily Carter</h3>
+    <ul>
+      <li><a href="home.html">Dashboard</a></li>
+      <li><a href="accounts.html">Accounts</a></li>
+      <li class="active"><a href="#">Payments</a></li>
+      <li><a href="transactions.html">Transfers</a></li>
+      <li><a href="statements.html">Statements</a></li>
+      <li><a href="cards.html">Cards</a></li>
+    </ul>
+
+    <div class="bottom-links">
+      <a href="helpandsupport.html">Help & Support</a>
+      <a href="profileandsetting.html">Profile & Settings</a>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <h2>Bill Payments</h2>
+
+    <!-- CATEGORY -->
+    <div class="categories">
+      <button onclick="selectCategory('Electricity')">Electricity</button>
+      <button onclick="selectCategory('Mobile')">Mobile</button>
+      <button onclick="selectCategory('Internet')">Internet</button>
+      <button onclick="selectCategory('Water')">Water</button>
+    </div>
+
+    <!-- FORM -->
+    <div class="form-box">
+      <h3 id="categoryTitle">Select a bill type</h3>
+
+      <select id="provider">
+        <option value="">Select Provider</option>
+      </select>
+
+      <input type="text" id="accountNumber" placeholder="Enter Account Number">
+
+      <input type="number" id="amount" placeholder="Enter Amount">
+
+      <button class="proceed-btn" onclick="proceedPayment()">Proceed to Pay</button>
+    </div>
+
+    <!-- CONFIRM -->
+    <div id="confirmBox" class="confirm-box">
+      <h3>Confirm Payment</h3>
+      <p id="summary"></p>
+
+      <button onclick="confirmPayment()">Confirm Payment</button>
+    </div>
+
+  </main>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>Home | About | Features | Contact</p>
+  <p>© 2026 Online Banking Mock</p>
+</footer>
+
+<script src="assets/css/js/payments.js"></script>
+</body>
+</html>

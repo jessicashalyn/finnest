@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(to right, #292E38, #73819E);
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.header {
+  padding: 15px 30px;
+  border-bottom: 1px solid #A4A4B2;
+  color: white;
+}
+
+/* LOGIN BOX */
+.login-container {
+  background: rgba(255, 255, 255, 0.05);
+  width: 400px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+/* TITLE */
+.login-container h1 {
+  margin-bottom: 30px;
+  color: white;
+}
+
+/* INPUTS */
+form {
+  text-align: left;
+}
+
+label {
+  font-size: 14px;
+  color: #A4A4B2;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 20px;
+  border: none;
+  border-radius: 6px;
+  background: #485478;
+  color: white;
+}
+
+input::placeholder {
+  color: #A4A4B2;
+}
+
+/* OPTIONS */
+.options {
+  margin-bottom: 20px;
+  color: #A4A4B2;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(to right, #292E38, #73819E);
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* FORGOT */
+.forgot {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 13px;
+  color: #A4A4B2;
+  cursor: pointer;
+}
+
+.forgot:hover {
+  color: white;
+}
+/* ================= LAPTOP ================= */
+@media (max-width: 1024px) {
+  /* Small laptop styles */
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  /* Tablet styles */
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  /* Mobile styles */
+}

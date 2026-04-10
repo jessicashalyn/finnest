@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Accounts - SecureBank</title>
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/js/accounts.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <h2>🏦 SecureBank</h2>
+
+  <div class="header-right">
+    <span class="icon" onclick="goToNotifications()">🔔</span>
+    <img src="https://randomuser.me/api/portraits/women/44.jpg" class="profile-pic"/>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="profile">
+      <img src="https://randomuser.me/api/portraits/women/44.jpg">
+      <p>Emily Carter</p>
+    </div>
+
+    <ul>
+      <li><a href="home.html">Dashboard</a></li>
+      <li class="active"><a href="accounts.html">Accounts</a></li>
+      <li><a href="payments.html">Payments</a></li>
+      <li><a href="transfers.html">Transfers</a></li>
+      <li><a href="statements.html">Statements</a></li>
+      <li><a href="cards.html">Cards</a></li>
+    </ul>
+
+    <div class="bottom-links">
+      <a href="helpandsupport.html">Help & Support</a>
+      <a href="profileandsetting.html">Profile & Settings</a>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <h2 class="title">Account Details</h2>
+
+    <!-- ACCOUNT INFO -->
+    <div class="card" id="accountInfo"></div>
+
+    <!-- LINKED CARDS -->
+    <h3 class="sub-title">Linked Cards</h3>
+    <div id="cardsContainer"></div>
+     <a href="create.html">
+          <button style="background:#485478;color:white;padding:10px;border:none;">
+                           Send Money
+          </button>
+      </a>
+      <a href="addbeneficiary.html">
+        <button style="background:#485478;color:white;padding:10px;border:none;">
+          Add Beneficiary
+        </button>
+      </a>
+  </main>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Features</a>
+  <a href="#">Contact</a>
+  <span>Disclaimer: This is a mock UI</span>
+  <p>© 2026 Online Banking Mock. All rights reserved.</p>
+</footer>
+
+<script src="assets/css/js/accounts.js"></script>
+</body>
+</html>

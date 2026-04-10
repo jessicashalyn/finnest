@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - SecureBank</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/js/home.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">🏦 SecureBank</div>
+
+  <div class="header-right">
+    <a href="notifications.html" class="icon">🔔</a>
+    <div class="profile-box" onclick="openProfile()">
+      <img src="https://i.pravatar.cc/40" alt="profile">
+    </div>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="profile">👤 <span id="userName">User</span></div>
+      <ul>
+       <li class="active"><a href="home.html">Dashboard</a></li>
+       <li><a href="accounts.html">Accounts</a></li>
+       <li><a href="payments.html">Payments</a></li>
+       <li><a href="transfers.html">Transfers</a></li>
+       <li><a href="statement.html">Statements</a></li>
+       <li><a href="cards.html">Cards</a></li>
+    </ul>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+    <div class="bottom-links">
+      <p><a href="helpandsupport.html">Help & Support</a></p>
+      <p><a href="profileandsetting.html">Profile & Settings</a></p>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <h2 id="welcomeText">Welcome back</h2>
+
+    <!-- ACCOUNT IMAGE -->
+    <div id="accountImage" class="image-box"></div>
+
+    <!-- ACTION BUTTONS -->
+    <div class="actions">
+      <button onclick="action('Transfer Money')">Transfer Money</button>
+      <button onclick="action('Pay Bills')">Pay Bills</button>
+      <button onclick="action('View Transactions')">View Transactions</button>
+    </div>
+
+    <!-- TABLE -->
+    <div class="table">
+      <h3>Recent Transactions</h3>
+
+      <table>
+        <tr>
+          <th>Date</th>
+          <th>Description</th>
+          <th>Sent To</th>
+          <th>Amount</th>
+        </tr>
+
+        <tbody id="transactionTable"></tbody>
+      </table>
+    </div>
+
+  </main>
+</div>
+
+<!-- FOOTER SAME AS INDEX -->
+<footer>
+  <div class="footer-links">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Features</a>
+    <a href="#">Contact</a>
+    <a href="#">Disclaimer</a>
+  </div>
+  <p>© 2026 Online Banking Mock. All rights reserved.</p>
+  <p class="disclaimer-text">Disclaimer: This is a mock UI</p>
+</footer>
+
+<script src="assets/css/js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Bank</title>
+  <!-- Inter Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/js/index.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+  <!-- Image from JS -->
+  <div id="hero-image"></div>
+
+  <!-- Content ON TOP of image -->
+  <div class="hero-content">
+    <h1>Smart, Secure & Simple Online Banking</h1>
+    <p>Manage your money anytime, anywhere with our modern banking experience.</p>
+
+    <div class="buttons">
+      <button onclick="login()">Log In</button>
+      <button onclick="register()">Register</button>
+      <button onclick="goToHome()">Go to Dashboard</button>
+    </div>
+  </div>
+</section>
+
+  <!-- WHY CHOOSE -->
+  <section class="section">
+    <h2>Why Choose Our Online Banking?</h2>
+
+    <div class="card-grid">
+      <div class="card">Secure Transactions</div>
+      <div class="card">Fast & Easy Transfers</div>
+      <div class="card">User Friendly Design</div>
+      <div class="card">Smart Dashboard</div>
+      <div class="card">24/7 Access</div>
+      <div class="card">Mock Safe Bank</div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section">
+    <h2>Key Features</h2>
+    <p class="desc">
+      Account balance overview, Fund transfer, Bill payments, Profile settings, Notifications & more.
+    </p>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section">
+    <h2>How It Works</h2>
+
+    <div class="card-grid">
+      <div class="card">Create Account</div>
+      <div class="card">Login Securely</div>
+      <div class="card">View Dashboard</div>
+      <div class="card">Make Transactions</div>
+      <div class="card">Track History</div>
+    </div>
+  </section>
+
+  <!-- SECURITY -->
+  <section class="section">
+    <h2>Your Security Is Our Priority</h2>
+    <p class="desc">
+      Authentication, encrypted data, role-based access, session timeout, activity monitoring.
+    </p>
+  </section>
+
+  <!-- USERS -->
+  <section class="section">
+    <h2>Who Can Use This Platform?</h2>
+
+    <div class="card-grid">
+      <div class="card">Students Learning UI/UX</div>
+      <div class="card">Developers Practicing</div>
+      <div class="card">Trainers & Demo Projects</div>
+      <div class="card">Mock Banking Use</div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Ready to Explore Online Banking?</h2>
+    <p>Experience a modern and user-friendly banking interface.</p>
+
+    <div class="buttons">
+      <button onclick="startDemo()">Start Demo</button>
+      <button onclick="login()">Login Now</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+  <div class="footer-links">
+    <a href="#" onclick="navigate('home')">Home</a>
+    <a href="#" onclick="navigate('about')">About</a>
+    <a href="#" onclick="navigate('features')">Features</a>
+    <a href="#" onclick="navigate('contact')">Contact</a>
+    <a href="#" onclick="showDisclaimer()">Disclaimer</a>
+  </div>
+
+  <p>© 2026 Online Banking Mock. All rights reserved.</p>
+  <p class="disclaimer-text">Disclaimer: This is a mock UI</p>
+</footer>
+
+  <script src="assets/css/js/index.js"></script>
+</body>
+</html>

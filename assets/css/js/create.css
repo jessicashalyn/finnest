@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f4f6fb;
+}
+
+/* HEADER */
+.header {
+  background: #485478;
+  color: white;
+  padding: 15px;
+}
+
+/* FORM */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.form-box {
+  background: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 8px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: none;
+  background: #e6ebf5;
+}
+
+/* BUTTONS */
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.cancel-btn {
+  padding: 10px;
+  border: 1px solid #aaa;
+  background: white;
+}
+
+.transfer-btn {
+  padding: 10px;
+  background: #485478;
+  color: white;
+  border: none;
+}
+
+/* SUCCESS */
+.success-box {
+  display: none;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.tick {
+  font-size: 60px;
+  color: green;
+}
+
+/* FOOTER */
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #485478;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* ================= LAPTOP ================= */
+@media (max-width: 1024px) {
+  /* Small laptop styles */
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  /* Tablet styles */
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  /* Mobile styles */
+}

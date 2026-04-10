@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Send Money</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/js/create.css">
+</head>
+
+<body>
+
+<header class="header">
+  <h2>SecureBank</h2>
+</header>
+
+<div class="container">
+
+  <div class="form-box">
+
+    <h2>Send Money</h2>
+
+    <label>From Account</label>
+    <select id="fromAccount">
+      <option value="">Select Account</option>
+      <option>Savings - 123456</option>
+      <option>Current - 987654</option>
+    </select>
+
+    <label>Beneficiary Account Number</label>
+    <input type="text" id="toAccount" placeholder="Enter account number">
+
+    <label>Amount</label>
+    <input type="number" id="amount" placeholder="Enter amount">
+
+    <label>Remarks</label>
+    <input type="text" id="remarks" placeholder="Optional">
+
+    <div class="btn-group">
+      <button class="cancel-btn" onclick="cancelTransfer()">Cancel</button>
+      <button class="transfer-btn" onclick="transferMoney()">Transfer</button>
+    </div>
+
+    <label>Select Beneficiary</label>
+          <select id="beneficiarySelect">
+            <option value="">Select Beneficiary</option>
+          </select>
+
+  </div>
+
+  <!-- SUCCESS SCREEN -->
+  <div id="successBox" class="success-box">
+    <div class="tick">✔</div>
+    <h3>Payment Successful</h3>
+    <p id="successDetails"></p>
+
+    <button onclick="goBack()">Back to Accounts</button>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>Home | About | Features | Contact</p>
+  <p>© 2026 Online Banking Mock</p>
+</footer>
+
+<script src="assets/css/js/create.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f4f6fb;
+}
+
+.header {
+  background: #485478;
+  color: white;
+  padding: 15px;
+}
+
+.container {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: white;
+  padding: 20px;
+  height: 100vh;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 10px;
+}
+
+.sidebar li.active {
+  background: #485478;
+  color: white;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: black;
+}
+
+.bottom-links {
+  margin-top: 40px;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* CATEGORY */
+.categories button {
+  margin: 5px;
+  padding: 10px 15px;
+  background: #485478;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* FORM */
+.form-box {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+input, select {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  width: 300px;
+}
+
+.proceed-btn {
+  background: #485478;
+  color: white;
+  padding: 10px;
+  border: none;
+}
+
+/* CONFIRM */
+.confirm-box {
+  display: none;
+  background: #fff;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  background: #485478;
+  color: white;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+/* ================= LAPTOP ================= */
+@media (max-width: 1024px) {
+  /* Small laptop styles */
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  /* Tablet styles */
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  /* Mobile styles */
+}
